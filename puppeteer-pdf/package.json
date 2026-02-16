@@ -1,0 +1,16 @@
+{
+  "name": "mednet-pdf-generator",
+  "version": "1.0.0",
+  "description": "PDF generation service using Puppeteer for Mednet Labs Training Assignment",
+  "main": "generate-pdf.js",
+  "scripts": {
+    "generate": "node generate-pdf.js",
+    "test": "node generate-pdf.js"
+  },
+  "keywords": ["pdf", "puppeteer", "mednet"],
+  "author": "Mednet Labs",
+  "license": "ISC",
+  "dependencies": {
+    "puppeteer": "^21.0.0"
+  }
+}
